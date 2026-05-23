@@ -108,6 +108,20 @@ git commit -m "docs: finalize high-quality developer handbook, explaining low-ba
 ```
 
 ---
+🎯 Why I Selected This Problem
+
+I selected the Operations Cockpit Dashboard because it allowed me to focus on the intersection of operational clarity, multilingual accessibility, and high-density enterprise UX within a constrained execution window.
+
+Rather than optimizing for feature volume, I intentionally chose a problem space where interface judgment, information hierarchy, keyboard efficiency, and real-time feedback loops matter more than visual spectacle. The brief strongly emphasized “taste, judgment, speed, and focus,” and this dashboard format naturally aligned with those priorities.
+
+I was particularly interested in exploring:
+
+keyboard-first operational workflows,
+bilingual enterprise interfaces for Indian operators,
+low-bandwidth resilience patterns,
+and real-time information density without sacrificing readability.
+
+The project was approached as if it were an internal tool actively used by logistics and operations teams during high-pressure decision windows each morning.n
 
 ## 🗄️ Technical Trade-offs & Current Constraints
 
@@ -123,16 +137,25 @@ git commit -m "docs: finalize high-quality developer handbook, explaining low-ba
 2. **WebSocket Grounding:** Swap the simulated tick intervals for true server-sent events (SSE) or WebSockets using an Express server node.
 3. **Interactive Control Console:** Draggable metric grids allowing operators to move and prioritize custom widgets based on active shifts.
 
----
+## 🤖 AI Use Log
 
-## 🐙 Shipping on GitHub Setup
+This project intentionally embraced modern AI-assisted development workflows while maintaining full transparency around usage, architectural decisions, and implementation ownership.
 
-To submit this project perfectly:
-1. Create a public or private repository named **`potens-intern-frontend-tejaswini-jadhav`** on your GitHub.
-2. In your AI Studio workspace, access the **Settings menu (top right) -> Export to GitHub** or **Export to ZIP** to download the clean archive source.
-3. Push your repository:
-   ```bash
-   git remote add origin https://github.com/[your-username]/potens-intern-frontend-tejaswini-jadhav.git
-   git push -u origin main
+| Tool / Assistant                        | Approximate Usage       | Purpose                                                                                                                                                                                                       
+| **ChatGPT**                             | ~6–8 prompts            | Topic selection analysis, deciding between frontend assignment options, operational UX direction, README refinement, and architecture positioning. |
+| **Claude**                              | ~8–10 prompts           | Generating and refining high-context product/design prompts used to guide dashboard structure, enterprise UX tone, and interaction philosophy  |
+| **Google AI Studio (Gemini 3.5 Flash)** | ~12 Turns / ~45k Tokens | UI implementation support, Tailwind layout refinement, bilingual spacing adjustments, keyboard shortcut orchestration, real-time metrics simulation, low-bandwidth mode logic, and technical documentation drafting. |
+
+### Notes on Usage
+
+AI tooling was primarily used as:
+
+* a rapid ideation accelerator,
+* a UI/UX brainstorming collaborator,
+* and an implementation co-pilot for repetitive scaffolding tasks.
+
+All final architectural decisions, feature prioritization, interaction patterns, and integration choices were reviewed, modified, and manually validated during development.
+
+
    ```
-4. If the repository is private, invite **`@ninadsumant`** as a collaborator via your GitHub Repository Settings page under **Collaborators & Teams**.
+
