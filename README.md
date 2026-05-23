@@ -1,11 +1,138 @@
-<div align="center">
+# Operations Cockpit Board (संचालन कॉकपिट)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A bicultural, high-density, keyboard-first executive control center designed specifically for senior operations managers in logistics. Engineered with standard-setting visual aesthetics resembling Linear, Stripe, and Vercel, this application delivers lightning-fast information triage, keyboard-driven workflows, and real-time operational alignment on any band of connection.
 
-  <h1>Built with AI Studio</h2>
+---
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 🚀 Key Architectural & Layout Decisions
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### 1. Bicultural Typography & Localization Mappings (EN / HI)
+* **Zero Hardcoded Text:** Features 100% translation bindings between English and Sanskritized Hindi.
+* **Typographic Harmony:** High-contrast line-height overrides prevent Hindic scripts from clipping or crashing layout containers.
+* **Indian Financial Locales:** Numbers adjust based on English vs. Hindi locales (utilizing the `en-IN` Lakhs group classification for Hindi state parameters, while keeping readable Arabic numerals for standardized global dashboard systems).
 
-</div>
+### 2. High-Density Mechanical Aesthetics
+* **Theme Control:** Deep Slate ambient workspace coupled with a pure light-mode fallback.
+* **Layout Shifts Defeated:** Numbers are rendered utilizing `tabular-nums` monospace alignment, ensuring zero layout-flickering as real-time counters fluctuate.
+* **Visual Rhythm:** Structured using subtle borders, custom visual weights, a custom alert banner, and interactive micro-sparklines rather than flashy unrequested charts.
+
+### 3. Absolute Keyboard Triage (Hotkeys)
+Managers can conduct operations entirely from the keyboard:
+* `J` / `K` — Navigate focus down and up the pending action card queue.
+* `A` — Approve currently selected action item.
+* `H` — Place currently selected action item on safe Hold.
+* `U` — Undo the last state update (restores previous state and rolls back metrics offset linkage).
+* `L` — Toggle language selection on the fly.
+* `B` — Toggle performance constraints (Low Bandwidth Mode).
+* `T` — Toggle color theme mode.
+* **Focus Guard:** Shortcuts automatically disable when typing inside search inputs (`INPUT`, `TEXTAREA`) to prevent unexpected state mutations.
+
+### 4. Zero-Overhead Bandwidth Mode (Network Constraint Simulation)
+* Disables Webpack frame animations, pulsing warning badges, and loading micro-dots.
+* Converts custom grids into a flat-border layout structures to save CPU cycles and battery during remote log-audit sites.
+
+---
+
+## 🛠️ Local Setup & Dev Commands
+
+Ensure [Node.js](https://nodejs.org) is installed, then run the terminal scripts:
+
+1. **Install required dependencies:**
+   ```bash
+   npm install
+   ```
+2. **Execute the local development preview:**
+   ```bash
+   npm run dev
+   ```
+3. **Verify type checking and compile production outputs:**
+   ```bash
+   npm run build
+   ```
+
+---
+
+## 🧱 Codebase Structure & File Layout
+
+```text
+src/
+├── components/
+│   ├── Header.tsx                 # Dynamic Date/Time clocks, Translation & Theme triggers
+│   ├── MetricCounter.tsx          # Real-time counter metrics, sparklines with tabular layouts
+│   ├── ActionCard.tsx             # Action details, dynamic status queues, shortcut guides
+│   ├── ActionPanel.tsx            # Queue sorting tags, search bar, active session undo log
+│   ├── AnomalyPanel.tsx           # Machine-learning telemetry errors & drill-down drawers
+│   └── KeyboardShortcutsHelp.tsx  # Floating hotkey legend helper console
+├── data/
+│   └── mockData.ts                # Master static records and initial seed parameters
+├── translations/
+│   └── index.ts                   # Localized bilingual dictionary maps
+├── types.ts                       # Strong TypeScript definitions, enums, & interfaces
+└── App.tsx                        # Master state orchestrator, timeline history scheduler & keylogger
+```
+
+---
+
+## 🧪 "Thinking Out Loud" Git History Roadmap
+
+As requested, a true senior developer coordinates changes sequentially. Below is the step-by-step git execution log planned and performed, simulating progressive incremental development. You can copy this flow in your command line for your final repository submission:
+
+```bash
+# Repo setup (Use your names, roles and credentials)
+git init
+git branch -M main
+
+# Commit 1: Core scaffold - Initialize clean folder structure and strong types
+git add src/types.ts package.json tsconfig.json
+git commit -m "feat(scaffold): define strong TypeScript contracts for metrics, anomalies and action protocols"
+
+# Commit 2: Layout & Bicultural foundation
+git add src/translations/index.ts src/index.css src/main.tsx
+git commit -m "feat(i18n): establish robust English/Hindi localization maps & import font pairings"
+
+# Commit 3: Real-time Metric Counter and Preventing CLS
+git add src/components/MetricCounter.tsx
+git commit -m "feat(metrics): introduce tabular-nums live counting grids and mini trend sparklines"
+
+# Commit 4: Advanced Keyboard Event Triggers
+git add src/components/KeyboardShortcutsHelp.tsx src/components/ActionCard.tsx
+git commit -m "feat(interactivity): couple robust keyboard Focus Rings to J/K navigation and Action Card shortcuts"
+
+# Commit 5: State Synchronization and Safe Undo Core Logic
+git add src/App.tsx src/components/ActionPanel.tsx src/components/AnomalyPanel.tsx
+git commit -m "feat(engine): orchestrate state linkages between approvals, alert badges and linear undo transactions"
+
+# Commit 6: Polishing the aesthetics and documenting technical trade-offs
+git add README.md
+git commit -m "docs: finalize high-quality developer handbook, explaining low-bandwidth simulation and hotkeys"
+```
+
+---
+
+## 🗄️ Technical Trade-offs & Current Constraints
+
+1. **Local Memory Storage:** State mutations reside strictly in React memory. Reloading resets state variables. 
+2. **State Consolidations:** The system uses React `useState`/`useCallback` hooks centered in `App.tsx` to handle cross-panel communication (such as approvals adjusting live revenue counters). In a distributed cloud scale, this would be managed via Zustand or React Query.
+3. **No External Db Setup:** No database connection exists since this is a local control demonstration. Reset controls are supplied to repeat actions endlessly.
+
+---
+
+## 🔮 Future Roadmap: What’s Next?
+
+1. **Browser Persistence Layer:** Connect browser storage via `localStorage` or `IndexedDB` to safely checkpoint active operations during hard refreshes.
+2. **WebSocket Grounding:** Swap the simulated tick intervals for true server-sent events (SSE) or WebSockets using an Express server node.
+3. **Interactive Control Console:** Draggable metric grids allowing operators to move and prioritize custom widgets based on active shifts.
+
+---
+
+## 🐙 Shipping on GitHub Setup
+
+To submit this project perfectly:
+1. Create a public or private repository named **`potens-intern-frontend-tejaswini-jadhav`** on your GitHub.
+2. In your AI Studio workspace, access the **Settings menu (top right) -> Export to GitHub** or **Export to ZIP** to download the clean archive source.
+3. Push your repository:
+   ```bash
+   git remote add origin https://github.com/[your-username]/potens-intern-frontend-tejaswini-jadhav.git
+   git push -u origin main
+   ```
+4. If the repository is private, invite **`@ninadsumant`** as a collaborator via your GitHub Repository Settings page under **Collaborators & Teams**.

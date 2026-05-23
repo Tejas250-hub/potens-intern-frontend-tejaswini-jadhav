@@ -1,0 +1,6 @@
+{
+  "name": "Operations Cockpit Dashboard",
+  "description": "A high-fidelity bilingual operations dashboard built for senior managers, providing real-time live metrics, anomaly logs, keyboard shortcuts, low-bandwidth mode, and quick operational approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
